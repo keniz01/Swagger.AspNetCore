@@ -8,11 +8,11 @@ namespace Swagger.AspNetCore.Swagger
     public static class SwaggerExtensions
     {
         /// <summary>
-        /// Adds Sidetrade Swagger services to middleware.
+        /// Adds Swagger services to middleware.
         /// </summary>
         /// <param name="app">IApplicationBuilder.</param>
         /// <returns>IApplicationBuilder.</returns>
-        public static IApplicationBuilder UseSidetradeSwagger(this IApplicationBuilder app)
+        public static IApplicationBuilder UseCustomSwagger(this IApplicationBuilder app)
         {
             
             app.UseSwagger();
@@ -24,11 +24,11 @@ namespace Swagger.AspNetCore.Swagger
         }
 
         /// <summary>
-        /// Registers Sidetrade Swagger services.
+        /// Registers Swagger services.
         /// </summary>
         /// <param name="services">IServiceCollection.</param>
         /// <returns>IServiceCollection.</returns>
-        public static IServiceCollection AddSidetradeSwagger(this IServiceCollection services)
+        public static IServiceCollection AddCustomSwagger(this IServiceCollection services)
         {
             services.AddEndpointsApiExplorer();
             services.AddSwaggerGen();
