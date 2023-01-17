@@ -1,4 +1,4 @@
-﻿namespace Sidetrade.Foundation.Swagger.Headers.AllHeaders
+﻿namespace Swagger.AspNetCore.Swagger.Headers.AllHeaders
 {
     /// <summary>
     /// Adds all headers.

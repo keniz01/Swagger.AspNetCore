@@ -1,10 +1,9 @@
 ﻿using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.ApiExplorer;
 using Microsoft.Extensions.DependencyInjection;
-using Sidetrade.Foundation.Swagger.Middleware;
+using Swagger.AspNetCore.Swagger.Middleware;
 
-namespace Sidetrade.Foundation.Swagger
+namespace Swagger.AspNetCore.Swagger
 {
     public static class SwaggerExtensions
     {

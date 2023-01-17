@@ -1,7 +1,7 @@
 ﻿using Microsoft.OpenApi.Models;
 using Swashbuckle.AspNetCore.SwaggerGen;
 
-namespace Sidetrade.Foundation.Swagger.Headers.Correlation
+namespace Swagger.AspNetCore.Swagger.Headers.Correlation
 {
     /// <summary>
     /// Allows for the X-CORRELATION-ID HTTP header to be added to the request. 

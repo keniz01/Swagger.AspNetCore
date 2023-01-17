@@ -1,12 +1,7 @@
 ﻿using Microsoft.OpenApi.Models;
 using Swashbuckle.AspNetCore.SwaggerGen;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
-namespace Sidetrade.Foundation.Swagger.Headers.AllHeaders
+namespace Swagger.AspNetCore.Swagger.Headers.AllHeaders
 {
     public class AuthenticationHeadersFilter : IOperationFilter
     {

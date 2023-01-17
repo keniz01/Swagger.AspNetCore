@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc.ApiExplorer;
 using Microsoft.Extensions.Options;
 using Swashbuckle.AspNetCore.SwaggerUI;
 
-namespace Sidetrade.Foundation.Swagger.Middleware
+namespace Swagger.AspNetCore.Swagger.Middleware
 {
     public class ConfigureSwaggerUIOptions : IConfigureOptions<SwaggerUIOptions>
     {

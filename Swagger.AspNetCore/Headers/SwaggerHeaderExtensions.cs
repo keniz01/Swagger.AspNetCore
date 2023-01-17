@@ -1,7 +1,7 @@
 ﻿using Microsoft.OpenApi.Models;
 using Swashbuckle.AspNetCore.SwaggerGen;
 
-namespace Sidetrade.Foundation.Swagger.Headers
+namespace Swagger.AspNetCore.Swagger.Headers
 {
     public static class SwaggerHeaderExtensions
     {

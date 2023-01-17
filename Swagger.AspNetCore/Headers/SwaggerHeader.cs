@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace Sidetrade.Foundation.Swagger.Headers
+namespace Swagger.AspNetCore.Swagger.Headers
 {
     /// <summary>
     /// Header properties.

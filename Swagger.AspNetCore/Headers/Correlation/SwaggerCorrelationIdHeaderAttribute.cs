@@ -1,4 +1,4 @@
-﻿namespace Sidetrade.Foundation.Swagger.Headers.Correlation
+﻿namespace Swagger.AspNetCore.Swagger.Headers.Correlation
 {
     /// <summary>
     /// Enforces additional of X-CULTURE property.

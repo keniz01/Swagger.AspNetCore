@@ -3,12 +3,12 @@ using Microsoft.AspNetCore.Mvc.ApiExplorer;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
 using Microsoft.OpenApi.Models;
-using Sidetrade.Foundation.Swagger.Headers.AllHeaders;
-using Sidetrade.Foundation.Swagger.Headers.Correlation;
+using Swagger.AspNetCore.Swagger.Headers.AllHeaders;
+using Swagger.AspNetCore.Swagger.Headers.Correlation;
 using Swashbuckle.AspNetCore.SwaggerGen;
 using System.Reflection;
 
-namespace Sidetrade.Foundation.Swagger.Middleware
+namespace Swagger.AspNetCore.Swagger.Middleware
 {
     public class ConfigureSwaggerOptions : IConfigureOptions<SwaggerGenOptions>
     {
